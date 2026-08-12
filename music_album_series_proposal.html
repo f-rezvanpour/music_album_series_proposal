@@ -1,0 +1,369 @@
+<!doctype html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#08090b">
+<title>Creative Treatment — سریال موزیکال ۸ قسمتی</title>
+<style>
+:root{
+--bg:#08090b;--panel:#111318;--panel2:#171a20;--text:#f7f3ea;--muted:#a7a8ad;
+--gold:#d8b66a;--gold2:#8f7442;--line:rgba(255,255,255,.09);--soft:rgba(216,182,106,.11)
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{
+margin:0;background:
+radial-gradient(circle at 10% 4%,rgba(216,182,106,.10),transparent 30%),
+radial-gradient(circle at 90% 32%,rgba(70,90,120,.08),transparent 26%),var(--bg);
+color:var(--text);font-family:Tahoma,"Segoe UI",Arial,sans-serif;line-height:1.85;overflow-x:hidden
+}
+body:before{content:"";position:fixed;inset:0;pointer-events:none;z-index:99;opacity:.1;
+background-image:url("data:image/svg+xml,%3Csvg viewBox='0 0 180 180' xmlns='http://www.w3.org/2000/svg'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.75' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.35'/%3E%3C/svg%3E")}
+a{text-decoration:none;color:inherit}
+.wrap{width:min(1180px,calc(100% - 40px));margin:auto}
+.nav{position:fixed;top:16px;left:50%;transform:translateX(-50%);z-index:50;width:min(1120px,calc(100% - 28px));
+display:flex;align-items:center;justify-content:space-between;padding:10px 14px;border:1px solid var(--line);
+border-radius:18px;background:rgba(8,9,11,.74);backdrop-filter:blur(18px);box-shadow:0 18px 50px rgba(0,0,0,.28)}
+.brand{font-size:12px;letter-spacing:2px;color:var(--gold);font-weight:900}
+.navlinks{display:flex;gap:6px;flex-wrap:wrap}.navlinks a{font-size:11px;color:#c9c9cd;padding:6px 9px;border-radius:10px}
+.navlinks a:hover{background:var(--soft);color:#fff}
+.hero{min-height:100vh;display:grid;place-items:center;padding:120px 0 70px;position:relative}
+.hero-grid{display:grid;grid-template-columns:1.08fr .92fr;gap:55px;align-items:center}
+.kicker,.num{font-size:12px;letter-spacing:3px;color:var(--gold);font-weight:900}
+h1{font-size:clamp(48px,8vw,104px);line-height:.98;margin:18px 0 24px;letter-spacing:-4px}
+h1 span{display:block;color:var(--gold)} .hero p{font-size:18px;color:#b7b8bd;max-width:700px}
+.badges,.tags{display:flex;flex-wrap:wrap;gap:8px;margin-top:24px}.badge,.tag{padding:7px 11px;border-radius:999px;border:1px solid var(--line);font-size:11px;color:#c9cacf;background:rgba(255,255,255,.02)}
+.hero-art{aspect-ratio:4/5;border-radius:30px;border:1px solid var(--line);position:relative;overflow:hidden;
+background:radial-gradient(circle at 35% 25%,rgba(216,182,106,.20),transparent 24%),linear-gradient(150deg,#191c22,#090a0d 70%);
+box-shadow:0 40px 110px rgba(0,0,0,.5)}
+.hero-art:after{content:"";position:absolute;inset:0;background:repeating-linear-gradient(112deg,transparent 0 24px,rgba(255,255,255,.04) 25px,transparent 27px);animation:rain 5s linear infinite}
+@keyframes rain{to{background-position:0 220px}}
+.city{position:absolute;inset:auto 0 0;height:60%;opacity:.52}.city i{position:absolute;bottom:0;background:#050608;border-top:1px solid rgba(255,255,255,.05)}
+.city i:nth-child(1){right:0;width:14%;height:45%}.city i:nth-child(2){right:15%;width:10%;height:72%}.city i:nth-child(3){right:27%;width:17%;height:54%}
+.city i:nth-child(4){right:45%;width:13%;height:84%}.city i:nth-child(5){right:59%;width:16%;height:60%}.city i:nth-child(6){right:76%;width:10%;height:76%}.city i:nth-child(7){right:87%;width:13%;height:49%}
+.silhouette{position:absolute;left:50%;bottom:0;transform:translateX(-50%);width:48%;height:72%}.head{position:absolute;width:34%;aspect-ratio:1;border-radius:45%;background:#050608;left:33%;top:2%}.body{position:absolute;width:72%;height:72%;background:#050608;border-radius:38% 38% 10% 10%;left:14%;bottom:-10%}
+.hero-number{position:absolute;left:25px;top:22px;font-size:110px;font-weight:900;color:rgba(255,255,255,.035)}
+section{padding:105px 0;border-top:1px solid rgba(255,255,255,.045)}
+.sec-head{display:flex;justify-content:space-between;gap:30px;align-items:end;margin-bottom:42px}
+h2{font-size:clamp(34px,5vw,62px);line-height:1.1;margin:8px 0}.sub{max-width:580px;color:var(--muted);font-size:14px}
+.statement{padding:40px;border-radius:26px;border:1px solid var(--line);background:linear-gradient(135deg,rgba(216,182,106,.08),rgba(255,255,255,.018));font-size:clamp(22px,3.4vw,40px);line-height:1.7;font-weight:800}
+.statement em{font-style:normal;color:var(--gold)}
+.metrics{display:grid;grid-template-columns:repeat(4,1fr);gap:14px;margin-top:18px}.metric{padding:24px;border-radius:20px;background:var(--panel);border:1px solid var(--line)}.metric b{display:block;color:var(--gold);font-size:38px;line-height:1.1}.metric span{font-size:12px;color:var(--muted)}
+.storyflow{display:grid;grid-template-columns:repeat(4,1fr);gap:12px}.flow{padding:20px;border:1px solid var(--line);border-radius:18px;background:var(--panel);min-height:105px;position:relative}.flow small{color:var(--gold);font-weight:900}.flow div{font-weight:800;margin-top:8px}.flow:after{content:"←";position:absolute;left:-11px;top:40%;color:var(--gold)}.flow:nth-child(4n):after,.flow:last-child:after{display:none}
+.character{display:grid;grid-template-columns:.9fr 1.1fr;gap:28px}.char-card{min-height:500px;border-radius:28px;border:1px solid var(--line);background:linear-gradient(155deg,#191c21,#0a0b0d);position:relative;overflow:hidden}.char-card:before{content:"YOUNES";position:absolute;left:10px;bottom:0;font-size:86px;font-weight:900;color:rgba(255,255,255,.025)}
+.char-face{position:absolute;left:50%;top:50%;transform:translate(-50%,-45%);width:220px;height:300px}.char-face .h{position:absolute;width:100px;height:125px;border-radius:44%;background:#050608;left:60px}.char-face .b{position:absolute;width:200px;height:220px;border-radius:35% 35% 10% 10%;background:#050608;left:10px;top:110px}
+.char-info{display:flex;flex-direction:column;justify-content:center}.quote{font-size:24px;line-height:1.65;color:#e9e1d1;margin-top:15px}
+.cast{display:grid;grid-template-columns:repeat(3,1fr);gap:14px;margin-top:20px}.cast-card{padding:24px;border-radius:20px;border:1px solid var(--line);background:var(--panel)}.cast-card h3{margin:0 0 7px;color:var(--gold)}.cast-card p{margin:0;color:var(--muted);font-size:13px}
+.episodes{display:grid;gap:14px}.ep{display:grid;grid-template-columns:105px 1fr 130px;gap:20px;align-items:center;padding:22px;border-radius:21px;border:1px solid var(--line);background:rgba(17,19,24,.8);transition:.35s}.ep:hover{transform:translateX(-7px);border-color:rgba(216,182,106,.38);background:#15181d}.epno{font-size:37px;font-weight:900;color:var(--gold)}.ep h3{font-size:23px;margin:0 0 5px}.ep p{margin:0;color:var(--muted);font-size:13px}.theme{text-align:left;color:var(--gold);font-size:11px}
+.triple{display:grid;grid-template-columns:repeat(3,1fr);gap:14px}.part{padding:28px;border:1px solid var(--line);border-radius:23px;background:var(--panel)}.part b{display:block;font-size:40px;color:var(--gold)}.part h3{margin:5px 0}.part p{margin:0;color:var(--muted);font-size:13px}
+.palette{display:grid;grid-template-columns:repeat(8,1fr);height:160px;border-radius:24px;overflow:hidden;border:1px solid var(--line)}.palette div{display:flex;align-items:end;padding:12px;font-size:10px;writing-mode:vertical-rl;transform:rotate(180deg);letter-spacing:1px}
+.palette div:nth-child(1){background:#1d2732}.palette div:nth-child(2){background:#50473f}.palette div:nth-child(3){background:#946f47}.palette div:nth-child(4){background:#674f42}.palette div:nth-child(5){background:#456052}.palette div:nth-child(6){background:#353b44}.palette div:nth-child(7){background:#202b36}.palette div:nth-child(8){background:#9c8156}
+.pipeline{display:grid;grid-template-columns:repeat(5,1fr);gap:12px}.step{padding:22px 16px;border:1px solid var(--line);border-radius:18px;background:var(--panel);text-align:center}.step strong{display:block;color:var(--gold);font-size:12px;margin-bottom:6px}.step span{font-size:12px;color:#d6d7da}
+.outro{min-height:100vh;position:relative;display:grid;place-items:center;overflow:hidden;border-top:1px solid rgba(255,255,255,.06);background:#050608}
+.outro:before,.outro:after{content:"";position:absolute;border-radius:50%;filter:blur(12px)}
+.outro:before{width:650px;height:650px;background:radial-gradient(circle,rgba(216,182,106,.18),transparent 67%);animation:orb 6s ease-in-out infinite}
+.outro:after{width:850px;height:1px;background:linear-gradient(90deg,transparent,var(--gold),transparent);box-shadow:0 0 28px rgba(216,182,106,.65);animation:scan 4s ease-in-out infinite}
+@keyframes orb{50%{transform:scale(1.13);opacity:.65}}@keyframes scan{0%,100%{transform:translateY(-150px);opacity:.15}50%{transform:translateY(150px);opacity:.9}}
+.outro-inner{text-align:center;position:relative;z-index:2;padding:30px}.outro-small{font-size:11px;letter-spacing:5px;color:#777;margin-bottom:18px}
+.outro-title{font-size:clamp(31px,6vw,76px);font-weight:900;line-height:1.35;background:linear-gradient(90deg,#8f7442,#f0d493,#fff2c1,#b18b4e);background-size:240% auto;-webkit-background-clip:text;background-clip:text;color:transparent;animation:shine 5s linear infinite;text-shadow:0 0 50px rgba(216,182,106,.08)}
+@keyframes shine{to{background-position:240% center}}
+.lovin{margin-top:18px;font-size:clamp(15px,2vw,22px);letter-spacing:8px;color:#eee;font-weight:800}
+.spark{width:8px;height:8px;border-radius:50%;background:var(--gold);box-shadow:0 0 22px var(--gold);margin:34px auto;animation:spark 1.6s ease-in-out infinite}@keyframes spark{50%{transform:scale(2.2);opacity:.35}}
+.footerline{font-size:11px;color:#666;letter-spacing:2px}
+.reveal{opacity:0;transform:translateY(30px);transition:opacity .8s ease,transform .8s ease}.reveal.show{opacity:1;transform:none}
+@media(max-width:900px){.navlinks{display:none}.hero-grid,.character{grid-template-columns:1fr}.hero-art{max-width:560px;width:100%;margin:auto}.metrics{grid-template-columns:repeat(2,1fr)}.storyflow{grid-template-columns:repeat(2,1fr)}.flow:after{display:none}.cast,.triple{grid-template-columns:1fr}.ep{grid-template-columns:70px 1fr}.theme{grid-column:2;text-align:right}.pipeline{grid-template-columns:repeat(2,1fr)}.palette{grid-template-columns:repeat(4,1fr);height:300px}.sec-head{display:block}.sub{margin-top:14px}}
+@media(max-width:520px){.wrap{width:min(100% - 24px,1180px)}h1{letter-spacing:-2px}.metrics{grid-template-columns:1fr}.storyflow{grid-template-columns:1fr}.ep{grid-template-columns:58px 1fr;padding:16px}.epno{font-size:28px}.palette{grid-template-columns:repeat(2,1fr);height:560px}.pipeline{grid-template-columns:1fr}.nav{top:9px}.statement{padding:25px}}
+
+.scenario-grid{display:grid;gap:18px}
+.scenario-chapter{border:1px solid var(--line);border-radius:24px;background:linear-gradient(180deg,rgba(255,255,255,.025),rgba(255,255,255,.012));overflow:hidden}
+.scenario-chapter summary{list-style:none;cursor:pointer;padding:24px 26px;display:flex;align-items:center;justify-content:space-between;gap:20px}
+.scenario-chapter summary::-webkit-details-marker{display:none}
+.scenario-title{display:flex;align-items:center;gap:18px}
+.scenario-index{font-size:34px;font-weight:900;color:var(--gold)}
+.scenario-name h3{margin:0;font-size:22px}.scenario-name span{font-size:12px;color:var(--muted)}
+.scenario-toggle{width:38px;height:38px;border:1px solid var(--line);border-radius:50%;display:grid;place-items:center;color:var(--gold);font-size:20px;transition:.3s}
+.scenario-chapter[open] .scenario-toggle{transform:rotate(45deg);background:var(--soft)}
+.scenario-body{padding:0 22px 22px}
+.reel-card{border:1px solid var(--line);border-radius:20px;background:var(--panel);padding:22px;margin-top:12px}
+.reel-head{display:flex;align-items:center;justify-content:space-between;gap:12px;margin-bottom:14px}
+.reel-code{font-size:12px;letter-spacing:2px;color:var(--gold);font-weight:900}
+.reel-role{font-size:11px;color:#c6c7cb;border:1px solid var(--line);border-radius:999px;padding:5px 9px}
+.reel-card h4{margin:0 0 10px;font-size:19px}
+.reel-card p{margin:0;color:#c4c5c9;font-size:13px}
+.beats{display:grid;grid-template-columns:repeat(4,1fr);gap:10px;margin-top:16px}
+.beat{padding:14px;border:1px solid var(--line);border-radius:14px;background:rgba(255,255,255,.018)}
+.beat b{display:block;color:var(--gold);font-size:10px;letter-spacing:1px;margin-bottom:6px}
+.beat span{font-size:12px;color:#d8d9dc}
+.cliff{margin-top:14px;padding:13px 15px;border-radius:14px;background:rgba(216,182,106,.08);border:1px solid rgba(216,182,106,.18);font-size:12px;color:#e6d8b6}
+@media(max-width:780px){.beats{grid-template-columns:1fr 1fr}.scenario-chapter summary{padding:18px}.scenario-index{font-size:28px}}
+@media(max-width:500px){.beats{grid-template-columns:1fr}.reel-head{align-items:flex-start;flex-direction:column}}
+
+
+#accessGate{position:fixed;inset:0;z-index:9999;display:grid;place-items:center;background:
+radial-gradient(circle at 50% 20%,rgba(216,182,106,.13),transparent 28%),
+linear-gradient(145deg,#08090b,#030405);transition:opacity .65s ease,visibility .65s ease}
+#accessGate.unlocked{opacity:0;visibility:hidden;pointer-events:none}
+.gate-bg{position:absolute;inset:0;overflow:hidden;pointer-events:none}
+.gate-bg:before{content:"";position:absolute;width:700px;height:700px;border:1px solid rgba(216,182,106,.08);border-radius:50%;left:50%;top:50%;transform:translate(-50%,-50%);box-shadow:0 0 120px rgba(216,182,106,.05);animation:gateRing 7s ease-in-out infinite}
+.gate-bg:after{content:"";position:absolute;left:0;right:0;top:50%;height:1px;background:linear-gradient(90deg,transparent,rgba(216,182,106,.5),transparent);animation:gateScan 5s ease-in-out infinite}
+@keyframes gateRing{50%{transform:translate(-50%,-50%) scale(1.12);opacity:.4}}
+@keyframes gateScan{0%,100%{transform:translateY(-220px);opacity:.15}50%{transform:translateY(220px);opacity:.8}}
+.gate-card{width:min(460px,calc(100% - 32px));position:relative;z-index:2;padding:38px 34px;border-radius:28px;border:1px solid rgba(255,255,255,.10);background:rgba(14,16,19,.76);backdrop-filter:blur(22px);box-shadow:0 35px 100px rgba(0,0,0,.55);text-align:center}
+.gate-logo{font-size:11px;letter-spacing:5px;color:var(--gold);font-weight:900;margin-bottom:24px}
+.gate-lock{width:64px;height:64px;margin:0 auto 20px;border:1px solid rgba(216,182,106,.28);border-radius:50%;display:grid;place-items:center;background:rgba(216,182,106,.07);box-shadow:0 0 35px rgba(216,182,106,.08)}
+.gate-lock svg{width:27px;fill:none;stroke:var(--gold);stroke-width:1.6}
+.gate-card h2{font-size:29px;margin:0 0 8px}.gate-card p{font-size:13px;color:var(--muted);margin:0 0 24px}
+.pass-wrap{position:relative}.pass-wrap input{width:100%;height:54px;border-radius:15px;border:1px solid var(--line);background:#090a0c;color:#fff;outline:none;padding:0 18px;text-align:left;direction:ltr;font-size:15px;transition:.25s}
+.pass-wrap input:focus{border-color:rgba(216,182,106,.55);box-shadow:0 0 0 4px rgba(216,182,106,.06)}
+.gate-btn{width:100%;height:52px;margin-top:12px;border:0;border-radius:15px;cursor:pointer;background:linear-gradient(90deg,#9c7c42,#e0bd72,#a58449);color:#08090b;font-weight:900;font-family:inherit;font-size:14px;transition:.25s}
+.gate-btn:hover{transform:translateY(-2px);box-shadow:0 12px 30px rgba(216,182,106,.15)}
+.gate-error{min-height:24px;margin-top:12px;color:#d97979;font-size:11px;opacity:0;transition:.25s}.gate-error.show{opacity:1}
+.gate-foot{margin-top:18px;color:#62646a;font-size:9px;letter-spacing:2px}
+.gate-card.shake{animation:gateShake .35s linear}@keyframes gateShake{25%{transform:translateX(-7px)}50%{transform:translateX(7px)}75%{transform:translateX(-4px)}}
+
+</style>
+</head>
+<body>
+
+<div id="accessGate">
+  <div class="gate-bg"></div>
+  <div class="gate-card" id="gateCard">
+    <div class="gate-logo">LOVIN MEDIA</div>
+    <div class="gate-lock">
+      <svg viewBox="0 0 24 24"><rect x="5" y="10" width="14" height="10" rx="2"/><path d="M8 10V7a4 4 0 0 1 8 0v3"/><path d="M12 14v2.5"/></svg>
+    </div>
+    <h2>Creative Treatment</h2>
+    <p>این پروپوزال خصوصی است. برای مشاهده رمز دسترسی را وارد کنید.</p>
+    <form id="gateForm">
+      <div class="pass-wrap"><input id="gatePassword" type="password" placeholder="Password" autocomplete="current-password" autofocus></div>
+      <button class="gate-btn" type="submit">ورود به پروپوزال</button>
+      <div class="gate-error" id="gateError">رمز واردشده صحیح نیست.</div>
+    </form>
+    <div class="gate-foot">PRIVATE PRESENTATION • 2026</div>
+  </div>
+</div>
+
+<nav class="nav">
+<div class="brand">LOVIN MEDIA • CREATIVE TREATMENT</div>
+<div class="navlinks"><a href="#concept">ایده</a><a href="#character">شخصیت</a><a href="#episodes">اپیزودها</a><a href="#scenarios">۲۴ سناریو</a><a href="#format">فرمت</a><a href="#production">تولید</a></div>
+</nav>
+
+<header class="hero">
+<div class="wrap hero-grid">
+<div class="reveal">
+<div class="kicker">AI CINEMATIC MUSIC SERIES</div>
+<h1>۸ آهنگ.<span>یک زندگی.</span></h1>
+<p>پیشنهاد تولید یک مینی‌سریال موزیکال اجتماعی در تهران؛ روایتی پیوسته که هر آهنگ، فصل تازه‌ای از زندگی یک شخصیت ثابت را آشکار می‌کند.</p>
+<div class="badges"><span class="badge">۸ Episode</span><span class="badge">۲۴ Cinematic Reels</span><span class="badge">Instagram First</span><span class="badge">Rock × Iranian Traditional</span></div>
+</div>
+<div class="hero-art reveal">
+<div class="hero-number">08</div>
+<div class="city"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+<div class="silhouette"><div class="head"></div><div class="body"></div></div>
+</div>
+</div>
+</header>
+
+<section id="concept"><div class="wrap">
+<div class="sec-head reveal"><div><div class="num">01 / CONCEPT</div><h2>از آلبوم موسیقی تا یک جهان داستانی</h2></div><div class="sub">هدف، ساخت چند موزیک‌ویدیوی جدا از هم نیست؛ هدف این است که مخاطب برای ادامه زندگی شخصیت، فردا دوباره برگردد.</div></div>
+<div class="statement reveal">هر آهنگ یک <em>اپیزود</em> است، هر اپیزود یک بحران، و هر پایان دلیلی برای دیدن قسمت بعد.</div>
+<div class="metrics reveal"><div class="metric"><b>8</b><span>آهنگ / اپیزود</span></div><div class="metric"><b>24</b><span>ویدیوی اصلی</span></div><div class="metric"><b>60s</b><span>مدت تقریبی هر Reel</span></div><div class="metric"><b>24</b><span>روز روایت متوالی پیشنهادی</span></div></div>
+</div></section>
+
+<section><div class="wrap">
+<div class="sec-head reveal"><div><div class="num">02 / STORY ENGINE</div><h2>چرخه‌ای که همه چیز را به هم وصل می‌کند</h2></div></div>
+<div class="storyflow reveal">
+<div class="flow"><small>01</small><div>خانواده</div></div><div class="flow"><small>02</small><div>پدر و بدهی</div></div><div class="flow"><small>03</small><div>فشار مالی</div></div><div class="flow"><small>04</small><div>عشق</div></div>
+<div class="flow"><small>05</small><div>شکست رابطه</div></div><div class="flow"><small>06</small><div>بیماری مادر</div></div><div class="flow"><small>07</small><div>انتخاب اشتباه</div></div><div class="flow"><small>08</small><div>زندان</div></div>
+<div class="flow"><small>09</small><div>فقدان</div></div><div class="flow"><small>10</small><div>آزادی</div></div><div class="flow"><small>11</small><div>مواجهه</div></div><div class="flow"><small>12</small><div>جنگ با خود</div></div>
+</div>
+</div></section>
+
+<section id="character"><div class="wrap">
+<div class="sec-head reveal"><div><div class="num">03 / CHARACTER</div><h2>یونس — نام موقت</h2></div><div class="sub">۲۳ ساله، پایین‌شهر تهران؛ نه لات کلیشه‌ای و نه خلافکار حرفه‌ای. جوانی که خیابان بزرگش کرده اما هنوز نتوانسته کاملاً خرابش کند.</div></div>
+<div class="character">
+<div class="char-card reveal"><div class="char-face"><div class="h"></div><div class="b"></div></div></div>
+<div class="char-info reveal"><div class="tags"><span class="tag">وفادار</span><span class="tag">غرورمند</span><span class="tag">کم‌حرف</span><span class="tag">عاطفی</span><span class="tag">خانواده‌دوست</span><span class="tag">Street Tehran</span></div>
+<div class="quote">«تمام زندگی تلاش کرده شبیه پدرش نشود؛ اما شرایط، هر روز او را یک قدم به همان مسیر نزدیک‌تر می‌کند.»</div></div>
+</div>
+<div class="cast reveal">
+<div class="cast-card"><h3>مادر</h3><p>خانه، امنیت و آخرین نقطه آرام زندگی یونس.</p></div>
+<div class="cast-card"><h3>پدر</h3><p>مردی شکسته، درگیر قمار، مشروب و بدهی؛ اما نه یک ضدقهرمان تک‌بعدی.</p></div>
+<div class="cast-card"><h3>دختر</h3><p>عشق یونس و نماد زندگی آرامی که همیشه آرزویش را داشته است.</p></div>
+</div>
+</div></section>
+
+<section id="episodes"><div class="wrap">
+<div class="sec-head reveal"><div><div class="num">04 / EPISODES</div><h2>۸ آهنگ، ۸ فصل از یک زندگی</h2></div><div class="sub">ترتیب قطعات حفظ می‌شود و هر اپیزود مستقیماً زمینه قسمت بعد را می‌سازد.</div></div>
+<div class="episodes">
+<div class="ep reveal"><div class="epno">01</div><div><h3>سفر تنهایی</h3><p>شروع از انتهای داستان؛ ترمینال، رفتن دختر و برگه ملاقات زندان.</p></div><div class="theme">رفتن / فقدان</div></div>
+<div class="ep reveal"><div class="epno">02</div><div><h3>دیوانگان</h3><p>چهار ماه قبل؛ زندگی روزمره یونس، پدر، مادر، بدهی و ورود دختر.</p></div><div class="theme">قبل از سقوط</div></div>
+<div class="ep reveal"><div class="epno">03</div><div><h3>سوخته‌دل</h3><p>رشد عشق میان آشوب؛ خیابان، موتور، قرارهای کوچک و اولین فاصله‌ها.</p></div><div class="theme">عشق وسط بحران</div></div>
+<div class="ep reveal"><div class="epno">04</div><div><h3>عاشقت بودم</h3><p>رابطه می‌شکند؛ فشار زندگی روی عشق سنگینی می‌کند و تماس مادر همه چیز را عوض می‌کند.</p></div><div class="theme">شکستن</div></div>
+<div class="ep reveal"><div class="epno">05</div><div><h3>قسم خورده</h3><p>مادر در بیمارستان؛ یونس قول می‌دهد همه چیز را درست کند و برای پول یک انتخاب خطرناک می‌کند.</p></div><div class="theme">قول / انتخاب</div></div>
+<div class="ep reveal"><div class="epno">06</div><div><h3>خون تنم</h3><p>زندان، انتظار ملاقات و لحظه‌ای که یونس از نگاه پدر می‌فهمد مادر را از دست داده است.</p></div><div class="theme">فقدان اصلی</div></div>
+<div class="ep reveal"><div class="epno">07</div><div><h3>مزرعه‌ی شعله‌ور</h3><p>آزادی، خانه خالی، خاطرات مادر و دیدن دختری که زندگی‌اش را ادامه داده است.</p></div><div class="theme">بازگشت به خاکستر</div></div>
+<div class="ep reveal"><div class="epno">08</div><div><h3>جنگ ما</h3><p>مواجهه با پدر و انتخاب نهایی؛ جنگ واقعی نه با دیگران، بلکه با چرخه‌ای است که باید متوقف شود.</p></div><div class="theme">جنگ با خود</div></div>
+</div>
+</div></section>
+
+
+<section id="scenarios"><div class="wrap">
+<div class="sec-head reveal">
+  <div><div class="num">05 / 24 VIDEO SCENARIOS</div><h2>سناریوی کامل ۲۴ ویدیو</h2></div>
+  <div class="sub">هر آهنگ سه بخش ۶۰ ثانیه‌ای دارد. هر بخش به‌تنهایی جذاب است، اما پایان آن مخاطب را مستقیماً به بخش بعد یا اپیزود بعد هدایت می‌کند.</div>
+</div>
+
+<div class="scenario-grid">
+
+<details class="scenario-chapter reveal" open>
+<summary><div class="scenario-title"><div class="scenario-index">01</div><div class="scenario-name"><h3>سفر تنهایی</h3><span>ترمینال / فقدان / شروع از پایان</span></div></div><div class="scenario-toggle">+</div></summary>
+<div class="scenario-body">
+<div class="reel-card"><div class="reel-head"><div class="reel-code">01A</div><div class="reel-role">HOOK</div></div><h4>پسر زخمی در ترمینال</h4><p>سحر است. ترمینال جنوب هنوز نیمه‌خالی است. یونس با تاکسی می‌رسد؛ صورتش زخمی، پیراهنش خاکی و روی آستینش لکه خون خشک شده. ساک کوچکی در دست دارد. بدون عجله وارد سالن می‌شود و میان مسافران دنبال یک نفر می‌گردد.</p><div class="beats"><div class="beat"><b>00–15s</b><span>ورود تاکسی، نمای نزدیک کفش و دست زخمی یونس.</span></div><div class="beat"><b>15–30s</b><span>حرکت آرام در سالن و نگاه‌های بی‌قرار.</span></div><div class="beat"><b>30–45s</b><span>از دور دختر کنار اتوبوس دیده می‌شود.</span></div><div class="beat"><b>45–60s</b><span>یونس می‌ایستد؛ جرئت نزدیک شدن ندارد.</span></div></div><div class="cliff">پایان: درِ اتوبوس بسته می‌شود؛ هنوز نمی‌دانیم رابطه این دو چیست.</div></div>
+<div class="reel-card"><div class="reel-head"><div class="reel-code">01B</div><div class="reel-role">CONFLICT</div></div><h4>آخرین نگاه</h4><p>اتوبوس آرام حرکت می‌کند. یونس چند قدم جلو می‌رود اما نمی‌دود. دختر پشت شیشه نشسته و بیرون را نگاه می‌کند، بدون اینکه او را ببیند. بازتاب چراغ‌های ترمینال روی شیشه فاصله میانشان را بیشتر می‌کند.</p><div class="beats"><div class="beat"><b>00–15s</b><span>حرکت اتوبوس و قدم‌های یونس در کنار آن.</span></div><div class="beat"><b>15–30s</b><span>کلوزآپ دختر پشت شیشه و یونس در بازتاب.</span></div><div class="beat"><b>30–45s</b><span>اتوبوس دورتر می‌شود؛ یونس متوقف می‌شود.</span></div><div class="beat"><b>45–60s</b><span>او چیزی را در مشت خود فشار می‌دهد.</span></div></div><div class="cliff">پایان: دوربین هنوز نشان نمی‌دهد چه چیزی در دست اوست.</div></div>
+<div class="reel-card"><div class="reel-head"><div class="reel-code">01C</div><div class="reel-role">CLIFFHANGER</div></div><h4>برگه ملاقات</h4><p>ترمینال تقریباً خالی شده. یونس روی نیمکت می‌نشیند. دستش را باز می‌کند: یک برگه ملاقات زندان. بخشی از برگه خیس و مچاله شده. او به جای اشک فقط خیره می‌ماند. سپس تصویر قطع می‌شود و نوشته «۴ ماه قبل» ظاهر می‌شود.</p><div class="beats"><div class="beat"><b>00–15s</b><span>تنهایی یونس روی نیمکت.</span></div><div class="beat"><b>15–30s</b><span>برگه از جیب بیرون می‌آید.</span></div><div class="beat"><b>30–45s</b><span>نمای واضح مهر ملاقات زندان.</span></div><div class="beat"><b>45–60s</b><span>کات به سیاهی و «۴ ماه قبل».</span></div></div><div class="cliff">اتصال به اپیزود ۲: مخاطب حالا می‌خواهد بداند چرا یونس زندان بوده و این دختر چرا رفته است.</div></div>
+</div></details>
+
+<details class="scenario-chapter reveal">
+<summary><div class="scenario-title"><div class="scenario-index">02</div><div class="scenario-name"><h3>دیوانگان</h3><span>زندگی روزمره / پدر / شروع بحران</span></div></div><div class="scenario-toggle">+</div></summary>
+<div class="scenario-body">
+<div class="reel-card"><div class="reel-head"><div class="reel-code">02A</div><div class="reel-role">HOOK</div></div><h4>چهار ماه قبل</h4><p>یونس را در زندگی معمولی می‌بینیم: صبح با موتور برای کار بیرون می‌زند، ظهر در تعمیرگاه یا پیک کار می‌کند و عصر برای مادر نان و دارو می‌خرد. خانه کوچک اما هنوز گرم است. مخاطب برای اولین بار نسخه آرام‌تر او را می‌بیند.</p><div class="beats"><div class="beat"><b>00–15s</b><span>صبح جنوب تهران و روشن شدن موتور.</span></div><div class="beat"><b>15–30s</b><span>کار سخت، دست‌های روغنی، شمارش پول کم.</span></div><div class="beat"><b>30–45s</b><span>خرید نان و داروی مادر.</span></div><div class="beat"><b>45–60s</b><span>لبخند کوتاه مادر؛ جای خالی پدر سر سفره.</span></div></div><div class="cliff">پایان: نیمه‌شب صدای کوبیدن شدید در خانه.</div></div>
+<div class="reel-card"><div class="reel-head"><div class="reel-code">02B</div><div class="reel-role">CONFLICT</div></div><h4>پدر برمی‌گردد</h4><p>پدر مست و زخمی وارد خانه می‌شود. یونس می‌فهمد دوباره پول از دست داده. بحث بالا می‌گیرد؛ مادر میانشان قرار می‌گیرد. یونس مشت خود را گره می‌کند اما برای مادر عقب می‌کشد. پدر به اتاق می‌رود و در را می‌کوبد.</p><div class="beats"><div class="beat"><b>00–15s</b><span>پدر پشت در، نفس‌زنان و آشفته.</span></div><div class="beat"><b>15–30s</b><span>مشاجره و اشاره به پول گمشده.</span></div><div class="beat"><b>30–45s</b><span>مادر میان پدر و پسر.</span></div><div class="beat"><b>45–60s</b><span>مشت گره‌کرده یونس باز می‌شود.</span></div></div><div class="cliff">پایان: صبح فردا یونس متوجه چند تماس بی‌پاسخ روی گوشی پدر می‌شود.</div></div>
+<div class="reel-card"><div class="reel-head"><div class="reel-code">02C</div><div class="reel-role">CLIFFHANGER</div></div><h4>بدهی</h4><p>یونس در مسیر کار برای اولین بار دختر را می‌بیند؛ یک برخورد کوتاه و ساده. شب وقتی به خانه می‌رسد سه مرد جلوی ساختمان ایستاده‌اند. یکی بدون داد و فریاد فقط می‌پرسد: «بابات هست؟» و بعد مبلغ بدهی را روی کاغذ نشان می‌دهد.</p><div class="beats"><div class="beat"><b>00–15s</b><span>برخورد کوتاه یونس و دختر در خیابان.</span></div><div class="beat"><b>15–30s</b><span>اولین نگاه و لبخند بسیار کوتاه.</span></div><div class="beat"><b>30–45s</b><span>شب؛ سه مرد جلوی خانه.</span></div><div class="beat"><b>45–60s</b><span>عدد بدهی در نمای نزدیک.</span></div></div><div class="cliff">اتصال به اپیزود ۳: عشق تازه شروع شده، اما بحران مالی همزمان وارد زندگی یونس شده است.</div></div>
+</div></details>
+
+<details class="scenario-chapter reveal">
+<summary><div class="scenario-title"><div class="scenario-index">03</div><div class="scenario-name"><h3>سوخته‌دل</h3><span>عشق میان آشوب / فاصله‌های اول</span></div></div><div class="scenario-toggle">+</div></summary>
+<div class="scenario-body">
+<div class="reel-card"><div class="reel-head"><div class="reel-code">03A</div><div class="reel-role">HOOK</div></div><h4>زندگی‌ای که می‌توانست داشته باشد</h4><p>رابطه یونس و دختر شکل گرفته. لحظات کوچک اما واقعی: چای در کافه ارزان، موتورسواری شبانه، ساندویچ روی جدول خیابان و خنده‌هایی که از جنس زندگی روزمره‌اند. برای چند لحظه یونس شبیه یک جوان معمولی دیده می‌شود.</p><div class="beats"><div class="beat"><b>00–15s</b><span>دو لیوان چای و دست‌هایشان روی میز.</span></div><div class="beat"><b>15–30s</b><span>موتور در خیابان شب.</span></div><div class="beat"><b>30–45s</b><span>غذا خوردن کنار خیابان و خنده دختر.</span></div><div class="beat"><b>45–60s</b><span>تماس پدر؛ لبخند یونس محو می‌شود.</span></div></div><div class="cliff">پایان: یونس تماس را رد می‌کند، اما گوشی دوباره زنگ می‌خورد.</div></div>
+<div class="reel-card"><div class="reel-head"><div class="reel-code">03B</div><div class="reel-role">CONFLICT</div></div><h4>قرارهایی که خراب می‌شوند</h4><p>یونس مدام میان عشق و خانواده کشیده می‌شود. یک قرار را دیر می‌رسد، یکی را کنسل می‌کند و در میانه دیدار باید برای حل مشکل پدر برود. دختر سعی می‌کند بفهمد اما کم‌کم خسته می‌شود.</p><div class="beats"><div class="beat"><b>00–15s</b><span>دختر تنها سر میز منتظر است.</span></div><div class="beat"><b>15–30s</b><span>یونس نفس‌زنان دیر می‌رسد.</span></div><div class="beat"><b>30–45s</b><span>تماس جدید؛ یونس دوباره بلند می‌شود.</span></div><div class="beat"><b>45–60s</b><span>نگاه دختر از پشت پنجره کافه.</span></div></div><div class="cliff">پایان: دختر دیگر برای رفتنش چیزی نمی‌گوید؛ فقط نگاه می‌کند.</div></div>
+<div class="reel-card"><div class="reel-head"><div class="reel-code">03C</div><div class="reel-role">CLIFFHANGER</div></div><h4>پیام آخر شب</h4><p>باران گرفته. یونس سر قرار منتظر است، گل یا هدیه ساده‌ای در دست دارد. زمان می‌گذرد و دختر نمی‌آید. گوشی روشن می‌شود: «یونس، من دیگه نمی‌تونم اینجوری ادامه بدم.» او پیام را چند بار می‌خواند.</p><div class="beats"><div class="beat"><b>00–15s</b><span>یونس زیر باران منتظر.</span></div><div class="beat"><b>15–30s</b><span>دقایق می‌گذرند، صندلی روبه‌رو خالی.</span></div><div class="beat"><b>30–45s</b><span>پیام روی گوشی.</span></div><div class="beat"><b>45–60s</b><span>هدیه خیس روی نیمکت جا می‌ماند.</span></div></div><div class="cliff">اتصال به «عاشقت بودم»: حالا عشق از نقطه امید وارد مرحله شکست شده است.</div></div>
+</div></details>
+
+<details class="scenario-chapter reveal">
+<summary><div class="scenario-title"><div class="scenario-index">04</div><div class="scenario-name"><h3>عاشقت بودم</h3><span>شکست رابطه / فروپاشی کنترل</span></div></div><div class="scenario-toggle">+</div></summary>
+<div class="scenario-body">
+<div class="reel-card"><div class="reel-head"><div class="reel-code">04A</div><div class="reel-role">HOOK</div></div><h4>آخرین تلاش</h4><p>یونس جلوی محل کار یا دانشگاه دختر منتظر می‌ماند. به جای صحنه عاشقانه، گفت‌وگویی سرد شکل می‌گیرد. دختر هنوز احساس دارد اما می‌گوید دیگر نمی‌تواند هر روز منتظر بحران بعدی باشد.</p><div class="beats"><div class="beat"><b>00–15s</b><span>یونس از دور دختر را می‌بیند.</span></div><div class="beat"><b>15–30s</b><span>راه رفتن کنار هم بدون تماس چشمی.</span></div><div class="beat"><b>30–45s</b><span>دختر حرف می‌زند؛ یونس فقط گوش می‌دهد.</span></div><div class="beat"><b>45–60s</b><span>او می‌خواهد دست دختر را بگیرد؛ دختر عقب می‌رود.</span></div></div><div class="cliff">پایان: فاصله کوچک میان دست‌هایشان تبدیل به تصویر اصلی ویدیو می‌شود.</div></div>
+<div class="reel-card"><div class="reel-head"><div class="reel-code">04B</div><div class="reel-role">CONFLICT</div></div><h4>فشار همه‌جا</h4><p>یونس همزمان شغلش را از دست می‌دهد، طلبکارها فشار می‌آورند و پدر ناپدید شده. او عصبی‌تر می‌شود. دختر تماس می‌گیرد اما یونس در میانه دعوا گوشی را قطع می‌کند؛ بعد پشیمان می‌شود ولی دیر شده است.</p><div class="beats"><div class="beat"><b>00–15s</b><span>صاحب‌کار پول کمی دست یونس می‌گذارد.</span></div><div class="beat"><b>15–30s</b><span>طلبکار جلوی تعمیرگاه.</span></div><div class="beat"><b>30–45s</b><span>تماس دختر؛ یونس با عصبانیت قطع می‌کند.</span></div><div class="beat"><b>45–60s</b><span>بعد از سکوت، چند بار تماس می‌گیرد؛ پاسخ نیست.</span></div></div><div class="cliff">پایان: عکس مشترکشان از صفحه گوشی حذف می‌شود.</div></div>
+<div class="reel-card"><div class="reel-head"><div class="reel-code">04C</div><div class="reel-role">CLIFFHANGER</div></div><h4>تماس مادر</h4><p>رابطه تمام شده. یونس در کوچه تنها نشسته، گوشی خاموش در دست. ناگهان تماس مادر می‌آید. جواب می‌دهد، صدای نفس سنگین و سپس افتادن چیزی شنیده می‌شود. یونس از جا می‌پرد و فقط می‌گوید: «مامان؟»</p><div class="beats"><div class="beat"><b>00–15s</b><span>تنهایی بعد از جدایی.</span></div><div class="beat"><b>15–30s</b><span>صفحه گوشی؛ تماس «مامان».</span></div><div class="beat"><b>30–45s</b><span>صدای افتادن وسیله و سکوت.</span></div><div class="beat"><b>45–60s</b><span>دویدن یونس در کوچه.</span></div></div><div class="cliff">اتصال به اپیزود ۵: عشق دیگر بزرگ‌ترین مشکل یونس نیست.</div></div>
+</div></details>
+
+<details class="scenario-chapter reveal">
+<summary><div class="scenario-title"><div class="scenario-index">05</div><div class="scenario-name"><h3>قسم خورده</h3><span>بیمارستان / قول / انتخاب اشتباه</span></div></div><div class="scenario-toggle">+</div></summary>
+<div class="scenario-body">
+<div class="reel-card"><div class="reel-head"><div class="reel-code">05A</div><div class="reel-role">HOOK</div></div><h4>قول کنار تخت</h4><p>مادر در بیمارستان است. یونس شب را روی صندلی کنار تخت می‌گذراند. مادر دست او را می‌گیرد. یونس بدون دیالوگ زیاد، با چشم و حرکت سر قول می‌دهد که همه چیز را درست کند.</p><div class="beats"><div class="beat"><b>00–15s</b><span>راهروی سرد بیمارستان.</span></div><div class="beat"><b>15–30s</b><span>دست مادر در دست یونس.</span></div><div class="beat"><b>30–45s</b><span>صورت خسته مادر و اشک کنترل‌شده یونس.</span></div><div class="beat"><b>45–60s</b><span>قبض و هزینه درمان روی میز.</span></div></div><div class="cliff">پایان: یونس مبلغ را می‌بیند و می‌فهمد پول ندارد.</div></div>
+<div class="reel-card"><div class="reel-head"><div class="reel-code">05B</div><div class="reel-role">CONFLICT</div></div><h4>پیشنهاد</h4><p>یونس از چند نفر پول قرض می‌خواهد و جواب منفی می‌گیرد. در نهایت یک آشنای قدیمی سراغش می‌آید و پیشنهاد کاری می‌دهد که ظاهراً ساده است: رساندن یک بسته و گرفتن پول.</p><div class="beats"><div class="beat"><b>00–15s</b><span>رد شدن درخواست قرض.</span></div><div class="beat"><b>15–30s</b><span>شمردن پول‌های خرد در کیف.</span></div><div class="beat"><b>30–45s</b><span>دیدار با آشنای قدیمی در قهوه‌خانه یا پارکینگ.</span></div><div class="beat"><b>45–60s</b><span>بسته روی میز؛ یونس مردد است.</span></div></div><div class="cliff">پایان: دست یونس بسته را برمی‌دارد.</div></div>
+<div class="reel-card"><div class="reel-head"><div class="reel-code">05C</div><div class="reel-role">CLIFFHANGER</div></div><h4>چراغ آبی در آینه</h4><p>یونس بسته را با موتور یا خودرو حمل می‌کند. هیچ‌چیز توضیح داده نمی‌شود. فقط اضطراب. در یک تقاطع چراغ‌های پلیس در آینه ظاهر می‌شوند. او سرعت نمی‌گیرد؛ فقط چهره‌اش یخ می‌زند.</p><div class="beats"><div class="beat"><b>00–15s</b><span>حرکت در شب و بسته کنار او.</span></div><div class="beat"><b>15–30s</b><span>نگاه‌های مداوم به آینه.</span></div><div class="beat"><b>30–45s</b><span>نور آبی و قرمز روی صورت.</span></div><div class="beat"><b>45–60s</b><span>دست پلیس روی شانه یونس / کات.</span></div></div><div class="cliff">اتصال به اپیزود ۶: قولی که برای نجات مادر داده بود، او را از مادر دور می‌کند.</div></div>
+</div></details>
+
+<details class="scenario-chapter reveal">
+<summary><div class="scenario-title"><div class="scenario-index">06</div><div class="scenario-name"><h3>خون تنم</h3><span>زندان / انتظار / مرگ مادر</span></div></div><div class="scenario-toggle">+</div></summary>
+<div class="scenario-body">
+<div class="reel-card"><div class="reel-head"><div class="reel-code">06A</div><div class="reel-role">HOOK</div></div><h4>روزهای تکراری</h4><p>زمان در زندان کند می‌شود. یونس روی دیوار روزها را خط می‌زند، غذا می‌گیرد، در حیاط قدم می‌زند و هر بار با صدای اعلام ملاقات سرش را بلند می‌کند. تنها چیزی که او را نگه داشته امید دیدن مادر است.</p><div class="beats"><div class="beat"><b>00–15s</b><span>کلید، در فلزی، شمارش روزها.</span></div><div class="beat"><b>15–30s</b><span>غذا و سکوت سلول.</span></div><div class="beat"><b>30–45s</b><span>اعلام ملاقات برای دیگران.</span></div><div class="beat"><b>45–60s</b><span>یونس هر بار ناامید می‌نشیند.</span></div></div><div class="cliff">پایان: بالاخره اسم خودش برای ملاقات خوانده می‌شود.</div></div>
+<div class="reel-card"><div class="reel-head"><div class="reel-code">06B</div><div class="reel-role">CONFLICT</div></div><h4>پشت شیشه</h4><p>یونس با لبخندی که مدت‌ها ندیده‌ایم وارد سالن ملاقات می‌شود. صندلی را پیدا می‌کند اما پشت شیشه مادر نیست. پدر نشسته؛ پیرتر، شکسته‌تر و سر پایین. یونس آرام می‌نشیند.</p><div class="beats"><div class="beat"><b>00–15s</b><span>راه رفتن سریع یونس به سمت سالن.</span></div><div class="beat"><b>15–30s</b><span>پیدا کردن شماره صندلی.</span></div><div class="beat"><b>30–45s</b><span>پدر پشت شیشه آشکار می‌شود.</span></div><div class="beat"><b>45–60s</b><span>لبخند یونس محو می‌شود.</span></div></div><div class="cliff">پایان: پدر نمی‌تواند گوشی را به گوشش ببرد.</div></div>
+<div class="reel-card"><div class="reel-head"><div class="reel-code">06C</div><div class="reel-role">CLIFFHANGER</div></div><h4>خبر بدون کلمه</h4><p>یونس گوشی ملاقات را برمی‌دارد اما هیچ جمله‌ای رد و بدل نمی‌شود. پدر فقط گریه می‌کند و سرش را پایین می‌اندازد. یونس همه چیز را می‌فهمد. گوشی آرام از دستش پایین می‌آید. صدای موسیقی روی سکوت سالن می‌ماند.</p><div class="beats"><div class="beat"><b>00–15s</b><span>دو نفر روبه‌روی هم، پشت شیشه.</span></div><div class="beat"><b>15–30s</b><span>پدر با چشم‌های خیس.</span></div><div class="beat"><b>30–45s</b><span>درک خبر روی صورت یونس.</span></div><div class="beat"><b>45–60s</b><span>گوشی پایین می‌آید؛ تصویر محو می‌شود.</span></div></div><div class="cliff">اتصال به اپیزود ۷: یونس بالاخره آزاد می‌شود، اما کسی که برایش می‌جنگید دیگر آنجا نیست.</div></div>
+</div></details>
+
+<details class="scenario-chapter reveal">
+<summary><div class="scenario-title"><div class="scenario-index">07</div><div class="scenario-name"><h3>مزرعه‌ی شعله‌ور</h3><span>آزادی / خانه خالی / عشق گذشته</span></div></div><div class="scenario-toggle">+</div></summary>
+<div class="scenario-body">
+<div class="reel-card"><div class="reel-head"><div class="reel-code">07A</div><div class="reel-role">HOOK</div></div><h4>آزادی بی‌مقصد</h4><p>در زندان باز می‌شود. یونس با یک کیسه کوچک بیرون می‌آید. کسی منتظرش نیست. شهر همان شهر است اما او دیگر همان آدم نیست. روی موتور یا اتوبوس به سمت محله قدیمی برمی‌گردد.</p><div class="beats"><div class="beat"><b>00–15s</b><span>باز شدن در خروجی.</span></div><div class="beat"><b>15–30s</b><span>تحویل وسایل شخصی.</span></div><div class="beat"><b>30–45s</b><span>ایستادن تنها بیرون زندان.</span></div><div class="beat"><b>45–60s</b><span>بازگشت به تهران.</span></div></div><div class="cliff">پایان: کلید خانه قدیمی را در دست می‌گیرد.</div></div>
+<div class="reel-card"><div class="reel-head"><div class="reel-code">07B</div><div class="reel-role">CONFLICT</div></div><h4>خانه‌ای که دیگر خانه نیست</h4><p>خانه نیمه‌خالی است. جای وسایل مادر روی دیوار مانده. یونس کمد را باز می‌کند و یکی از لباس‌های مادر را پیدا می‌کند. برای اولین بار بدون مقاومت فرو می‌ریزد و گریه می‌کند.</p><div class="beats"><div class="beat"><b>00–15s</b><span>باز شدن در خانه و سکوت.</span></div><div class="beat"><b>15–30s</b><span>جای خالی قاب‌ها و وسایل.</span></div><div class="beat"><b>30–45s</b><span>لباس مادر در کمد.</span></div><div class="beat"><b>45–60s</b><span>یونس لباس را بغل می‌کند.</span></div></div><div class="cliff">پایان: در میان وسایل، عکس قدیمی خودش و دختر را پیدا می‌کند.</div></div>
+<div class="reel-card"><div class="reel-head"><div class="reel-code">07C</div><div class="reel-role">CLIFFHANGER</div></div><h4>دیدن بدون برگشتن</h4><p>یونس دختر را پیدا می‌کند. از آن سوی خیابان نگاهش می‌کند. دختر آرام است و زندگی‌اش ادامه دارد. شاید کنار دوستانش باشد؛ لزوماً با فرد دیگری نیست. یونس تصمیم می‌گیرد نزدیک نشود. فقط نگاه می‌کند و راهش را ادامه می‌دهد.</p><div class="beats"><div class="beat"><b>00–15s</b><span>جست‌وجو در محله یا محل قدیمی دختر.</span></div><div class="beat"><b>15–30s</b><span>دختر از دور دیده می‌شود.</span></div><div class="beat"><b>30–45s</b><span>یونس یک قدم جلو می‌رود و می‌ایستد.</span></div><div class="beat"><b>45–60s</b><span>برمی‌گردد و در باران دور می‌شود.</span></div></div><div class="cliff">اتصال به اپیزود ۸: آخرین گره باقی‌مانده پدر است؛ کسی که تمام این چرخه از او شروع شد.</div></div>
+</div></details>
+
+<details class="scenario-chapter reveal">
+<summary><div class="scenario-title"><div class="scenario-index">08</div><div class="scenario-name"><h3>جنگ ما</h3><span>پدر / انتخاب نهایی / پایان فصل</span></div></div><div class="scenario-toggle">+</div></summary>
+<div class="scenario-body">
+<div class="reel-card"><div class="reel-head"><div class="reel-code">08A</div><div class="reel-role">HOOK</div></div><h4>پیدا کردن پدر</h4><p>یونس بعد از پرس‌وجو پدر را در اتاقی کوچک، قهوه‌خانه‌ای خلوت یا خانه‌ای فرسوده پیدا می‌کند. پدر به‌شدت شکسته و تنهاست. هیچ‌کدام در ابتدا حرفی نمی‌زنند.</p><div class="beats"><div class="beat"><b>00–15s</b><span>کوچه باریک و جست‌وجوی یونس.</span></div><div class="beat"><b>15–30s</b><span>باز شدن در و دیده شدن پدر.</span></div><div class="beat"><b>30–45s</b><span>سکوت طولانی میان دو نفر.</span></div><div class="beat"><b>45–60s</b><span>یونس روبه‌روی پدر می‌نشیند.</span></div></div><div class="cliff">پایان: مشت یونس آرام گره می‌شود.</div></div>
+<div class="reel-card"><div class="reel-head"><div class="reel-code">08B</div><div class="reel-role">CONFLICT</div></div><h4>جنگی که اتفاق نمی‌افتد</h4><p>پدر انتظار دعوا دارد. یونس تمام خشم سال‌ها را در چهره‌اش دارد. لحظه‌ای به نظر می‌رسد قرار است او را بزند. اما مشت باز می‌شود. یونس چیزی نمی‌گوید؛ فقط بلند می‌شود و از اتاق بیرون می‌رود.</p><div class="beats"><div class="beat"><b>00–15s</b><span>کلوزآپ دست و صورت یونس.</span></div><div class="beat"><b>15–30s</b><span>پدر چشم‌هایش را می‌بندد، منتظر ضربه.</span></div><div class="beat"><b>30–45s</b><span>مشت باز می‌شود.</span></div><div class="beat"><b>45–60s</b><span>یونس از در خارج می‌شود.</span></div></div><div class="cliff">پایان: برای اولین بار او مسیر پدر را تکرار نمی‌کند.</div></div>
+<div class="reel-card"><div class="reel-head"><div class="reel-code">08C</div><div class="reel-role">FINALE</div></div><h4>حرکت رو به جلو</h4><p>صبح روز بعد. یونس همان لباس همیشگی را می‌پوشد و انگشترش را دست می‌کند. از خانه بیرون می‌آید. این بار دوربین جلوی او حرکت می‌کند، نه پشت سرش. در چراغ قرمز پسر نوجوانی زخمی کنار خیابان می‌بیند؛ تصویری از گذشته خودش. چند ثانیه نگاه می‌کند. چراغ سبز می‌شود و حرکت می‌کند.</p><div class="beats"><div class="beat"><b>00–15s</b><span>نور صبح و آماده شدن یونس.</span></div><div class="beat"><b>15–30s</b><span>حرکت رو به دوربین در کوچه.</span></div><div class="beat"><b>30–45s</b><span>چراغ قرمز و نوجوان زخمی.</span></div><div class="beat"><b>45–60s</b><span>چراغ سبز؛ یونس می‌رود. کات به سیاه.</span></div></div><div class="cliff">پایان فصل: «جنگ» تمام نشده؛ اما برای اولین بار یونس خودش را انتخاب کرده است.</div></div>
+</div></details>
+
+</div>
+</div></section>
+
+<section id="format"><div class="wrap">
+<div class="sec-head reveal"><div><div class="num">06 / FORMAT</div><h2>هر آهنگ = سه Reel متصل</h2></div></div>
+<div class="triple reveal">
+<div class="part"><b>A</b><h3>HOOK</h3><p>شروع سریع، سؤال، تصویر یا اتفاقی که مخاطب را نگه دارد.</p></div>
+<div class="part"><b>B</b><h3>CONFLICT</h3><p>پیشبرد رابطه، بحران یا اطلاعات داستانی اصلی اپیزود.</p></div>
+<div class="part"><b>C</b><h3>CLIFFHANGER</h3><p>ضربه نهایی و اتصال مستقیم به آهنگ و اپیزود بعد.</p></div>
+</div>
+</div></section>
+
+<section><div class="wrap">
+<div class="sec-head reveal"><div><div class="num">07 / VISUAL LANGUAGE</div><h2>تهران؛ خشن، واقعی و شاعرانه</h2></div><div class="sub">کوچه‌های قدیمی، آسفالت خیس، موتور، نور زرد مغازه‌ها، ترمینال، بیمارستان، زندان، خانه کوچک و سکوت سحرگاهی.</div></div>
+<div class="palette reveal"><div>EP01 Cold Blue</div><div>EP02 Dirty Warm</div><div>EP03 Warm Amber</div><div>EP04 Desaturated</div><div>EP05 Hospital Green</div><div>EP06 Institutional Grey</div><div>EP07 Rain Blue</div><div>EP08 Sunrise</div></div>
+<div class="statement reveal" style="margin-top:18px;font-size:22px">Tehran Social Realism × Cinematic Music Video<br><em>واقع‌گرایی اجتماعی با زبان تصویر سینمایی</em></div>
+</div></section>
+
+<section id="production"><div class="wrap">
+<div class="sec-head reveal"><div><div class="num">08 / PRODUCTION</div><h2>پروسه تولید</h2></div><div class="sub">برای ثابت ماندن چهره، لباس، لوکیشن و جزئیات روایی، تولید بر پایه Character Bible و Continuity Bible انجام می‌شود.</div></div>
+<div class="pipeline reveal">
+<div class="step"><strong>PHASE 01</strong><span>Concept Approval</span></div><div class="step"><strong>PHASE 02</strong><span>Story Development</span></div><div class="step"><strong>PHASE 03</strong><span>Character Design</span></div><div class="step"><strong>PHASE 04</strong><span>World Building</span></div><div class="step"><strong>PHASE 05</strong><span>Storyboard</span></div>
+<div class="step"><strong>PHASE 06</strong><span>AI Keyframes</span></div><div class="step"><strong>PHASE 07</strong><span>AI Video</span></div><div class="step"><strong>PHASE 08</strong><span>Edit & Sound</span></div><div class="step"><strong>PHASE 09</strong><span>Quality Control</span></div><div class="step"><strong>PHASE 10</strong><span>Publishing</span></div>
+</div>
+<div class="statement reveal" style="margin-top:22px;font-size:22px">خروجی پیش‌تولید: Character Bible، Location Bible، Color Script، Timeline، Storyboard، Shot List، Prompt Bible، Wardrobe Guide و Continuity System.</div>
+</div></section>
+
+<section><div class="wrap">
+<div class="sec-head reveal"><div><div class="num">09 / VISION</div><h2>چشم‌انداز نهایی</h2></div></div>
+<div class="statement reveal">مخاطب در ابتدا برای شنیدن یک آهنگ وارد داستان می‌شود؛ اما هدف این است که بعد از چند قسمت، <em>برای فهمیدن ادامه داستان برگردد و آهنگ بعدی را بشنود.</em></div>
+<div class="metrics reveal"><div class="metric"><b>8</b><span>آهنگ</span></div><div class="metric"><b>8</b><span>فصل</span></div><div class="metric"><b>24</b><span>ویدیو</span></div><div class="metric"><b>1</b><span>زندگی واحد</span></div></div>
+</div></section>
+
+<section class="outro">
+<div class="outro-inner reveal">
+<div class="outro-small">A CREATIVE MUSIC SERIES TREATMENT</div>
+<div class="outro-title">طراحی شده توسط تیم لاوین مدیا</div>
+<div class="spark"></div>
+<div class="lovin">LOVIN MEDIA</div>
+<div class="footerline">CREATIVE • AI • CINEMA • STORY</div>
+</div>
+</section>
+
+<script>
+const io=new IntersectionObserver(entries=>{
+ entries.forEach(e=>{if(e.isIntersecting)e.target.classList.add('show')})
+},{threshold:.13});
+document.querySelectorAll('.reveal').forEach(el=>io.observe(el));
+
+const nav=document.querySelector('.nav');
+window.addEventListener('scroll',()=>{
+ nav.style.background=window.scrollY>80?'rgba(8,9,11,.91)':'rgba(8,9,11,.74)';
+});
+</script>
+
+<script>
+(function(){
+  const gate=document.getElementById('accessGate');
+  const form=document.getElementById('gateForm');
+  const input=document.getElementById('gatePassword');
+  const error=document.getElementById('gateError');
+  const card=document.getElementById('gateCard');
+  const PASSWORD='Amirali@500';
+
+  document.body.style.overflow='hidden';
+
+  form.addEventListener('submit',function(e){
+    e.preventDefault();
+    if(input.value===PASSWORD){
+      gate.classList.add('unlocked');
+      document.body.style.overflow='';
+      error.classList.remove('show');
+      setTimeout(()=>gate.style.display='none',700);
+    }else{
+      error.classList.add('show');
+      card.classList.remove('shake');
+      void card.offsetWidth;
+      card.classList.add('shake');
+      input.select();
+    }
+  });
+})();
+</script>
+
+</body>
+</html>
